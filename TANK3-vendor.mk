@@ -168,7 +168,7 @@ PRODUCT_COPY_FILES += \
     vendor/oblue/TANK3/proprietary/vendor/lib/libaal_key.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaal_key.so \
     vendor/oblue/TANK3/proprietary/vendor/lib/libaal_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaal_mtk.so \
     vendor/oblue/TANK3/proprietary/vendor/lib/libaedv.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaedv.so \
-    vendor/oblue/TANK3/proprietary/vendor/lib/libalsautils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libalsautils.so \
+    vendor/oblue/TANK3/proprietary/vendor/lib/libalsautils-mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libalsautils-mtk.so \
     vendor/oblue/TANK3/proprietary/vendor/lib/libaudiocompensationfilterc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiocompensationfilterc.so \
     vendor/oblue/TANK3/proprietary/vendor/lib/libaudioloudc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudioloudc.so \
     vendor/oblue/TANK3/proprietary/vendor/lib/libaudiosmartpamtk.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiosmartpamtk.so \
@@ -194,7 +194,6 @@ PRODUCT_COPY_FILES += \
     vendor/oblue/TANK3/proprietary/vendor/lib/libnvram_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvram_sec.so \
     vendor/oblue/TANK3/proprietary/vendor/lib/libpq_cust_base.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpq_cust_base.so \
     vendor/oblue/TANK3/proprietary/vendor/lib/libpqframework.so:$(TARGET_COPY_OUT_VENDOR)/lib/libpqframework.so \
-    vendor/oblue/TANK3/proprietary/vendor/lib/libtinycompress.so:$(TARGET_COPY_OUT_VENDOR)/lib/libtinycompress.so \
     vendor/oblue/TANK3/proprietary/vendor/lib/libudf.so:$(TARGET_COPY_OUT_VENDOR)/lib/libudf.so \
     vendor/oblue/TANK3/proprietary/vendor/lib/mt6895/arm.graphics-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6895/arm.graphics-V1-ndk_platform.so \
     vendor/oblue/TANK3/proprietary/vendor/lib/mt6895/libaal_cust_func.so:$(TARGET_COPY_OUT_VENDOR)/lib/mt6895/libaal_cust_func.so \
@@ -265,7 +264,7 @@ PRODUCT_COPY_FILES += \
     vendor/oblue/TANK3/proprietary/vendor/lib64/libaal_key.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaal_key.so \
     vendor/oblue/TANK3/proprietary/vendor/lib64/libaal_mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaal_mtk.so \
     vendor/oblue/TANK3/proprietary/vendor/lib64/libaedv.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaedv.so \
-    vendor/oblue/TANK3/proprietary/vendor/lib64/libalsautils.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libalsautils.so \
+    vendor/oblue/TANK3/proprietary/vendor/lib64/libalsautils-mtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libalsautils-mtk.so \
     vendor/oblue/TANK3/proprietary/vendor/lib64/libaudiocompensationfilterc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiocompensationfilterc.so \
     vendor/oblue/TANK3/proprietary/vendor/lib64/libaudioloudc.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudioloudc.so \
     vendor/oblue/TANK3/proprietary/vendor/lib64/libaudiosmartpamtk.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libaudiosmartpamtk.so \
@@ -295,7 +294,6 @@ PRODUCT_COPY_FILES += \
     vendor/oblue/TANK3/proprietary/vendor/lib64/libnvram_sec.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libnvram_sec.so \
     vendor/oblue/TANK3/proprietary/vendor/lib64/libpq_cust_base.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpq_cust_base.so \
     vendor/oblue/TANK3/proprietary/vendor/lib64/libpqframework.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libpqframework.so \
-    vendor/oblue/TANK3/proprietary/vendor/lib64/libtinycompress.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libtinycompress.so \
     vendor/oblue/TANK3/proprietary/vendor/lib64/libudf.so:$(TARGET_COPY_OUT_VENDOR)/lib64/libudf.so \
     vendor/oblue/TANK3/proprietary/vendor/lib64/mt6895/arm.graphics-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6895/arm.graphics-V1-ndk_platform.so \
     vendor/oblue/TANK3/proprietary/vendor/lib64/mt6895/libaal_cust_func.so:$(TARGET_COPY_OUT_VENDOR)/lib64/mt6895/libaal_cust_func.so \
